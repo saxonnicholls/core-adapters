@@ -3,6 +3,14 @@
 All notable changes to core-adapters. The format follows Keep a Changelog; versions follow semantic versioning, and the
 C++ headers, the CMake project and the Python package share one version (`scripts/check_version.py`).
 
+## [0.1.9] - 2026-12-14
+
+### Changed
+
+- `third_party/core` pinned to snicholls-core `v0.35.0` (was `v0.34.0`), the family's current version (no API change
+  here; the adapters build and pass unchanged).
+- README: the dependency table names the current core pin.
+
 ## [0.1.8] - 2026-12-14
 
 ### Changed
